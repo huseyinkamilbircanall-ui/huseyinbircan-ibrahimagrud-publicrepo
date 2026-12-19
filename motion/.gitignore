@@ -1,0 +1,6 @@
+/target/
+*.exe
+*.motion
+take-*.csv
+lengths.csv
+live-check.txt
